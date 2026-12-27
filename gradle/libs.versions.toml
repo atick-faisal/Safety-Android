@@ -23,6 +23,7 @@ lottie = "6.7.1"
 coroutines = "1.11.0"
 logger = "2.2.0"
 compileSdk = "37"
+compileSdkMinor = "1"
 minSdk = "24"
 targetSdk = "36"
 
