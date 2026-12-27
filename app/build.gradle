@@ -13,6 +13,7 @@ plugins {
 
 android {
     compileSdk = libs.versions.compileSdk.get().toInteger()
+    compileSdkMinor = libs.versions.compileSdkMinor.get().toInteger()
 
     defaultConfig {
         applicationId = "dev.atick.safety"
